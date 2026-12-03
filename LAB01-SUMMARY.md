@@ -8,7 +8,7 @@ How to fill this in
 -->
 
 - **Name:** Ghanavi
-- **ID:** 0007
+- **ID:**26110067 0007
 - **Repository:** https://github.com/<user>/cce5051-lab01-0007
 - **Final commit:** 
 - **Git version:** git --version 2.56.0
@@ -23,9 +23,13 @@ How to fill this in
 TODO
 ```
 
-**What base / ours / theirs represented here:** TODO
+**What base / ours / theirs represented here:** Base: Original version (Lead: TBD).
 
-**What `git merge --abort` restored and why it was safe:** TODO
+Ours: Current main version (Lead: Ravi).
+
+Theirs: Incoming feature/lead version (Lead: Asha).
+
+**What `git merge --abort` restored and why it was safe:** It cancelled the merge and restored main to its pre-merge state. It was safe because no additional changes needed saving.
 
 ## Exercise 2 · Multi-file conflicts
 
