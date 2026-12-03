@@ -19,9 +19,13 @@ How to fill this in
 
 **Conflicted `team.md` (with diff3 markers):**
 
-```text
-TODO
-```
+<<<<<<< HEAD
+Lead: Ravi
+||||||| 58202a4
+Lead: TBD
+=======
+Lead: Asha
+>>>>>>> feature/lead
 
 **What base / ours / theirs represented here:** Base: Original version (Lead: TBD).
 
